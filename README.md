@@ -5,9 +5,6 @@ Zabawa podcastu **Rozmowy Tylko Sportowe** na przerwę zimową: kibic wybiera, k
 Strona to statyczny `index.html` hostowany na GitHub Pages. Głosy trafiają do Arkusza Google przez Google Apps Script (adres w `CONFIG.endpoint`).
 
 Pliki:
-
 - `index.html` – cała aplikacja
 - `hero.jpg` – zdjęcie na okładce (licencja CC)
 - `logo.png` – herb RTS
-
-Kibicowska zabawa, nie jest to oficjalny serwis Widzewa Łódź.
